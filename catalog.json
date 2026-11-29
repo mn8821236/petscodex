@@ -13211,6 +13211,17 @@
                 "community",
                 "user-upload"
             ]
+        },
+        {
+            "id": "cozy-amber-tape-dispenser",
+            "path": "cozy-amber-tape-dispenser",
+            "displayName": "咔嚓胶带座 Amber Tape Dispenser",
+            "description": "琥珀卷轴拉出胶带，把带头压过齿口，咔嚓一声卷起断下的一小截。 Unspools a strip across the serrated edge, snips it, then curls up the cut end.",
+            "author": "Pets Codex user: Pets Codex Admin",
+            "tags": [
+                "community",
+                "user-upload"
+            ]
         }
     ]
 }

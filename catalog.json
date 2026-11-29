@@ -13222,6 +13222,17 @@
                 "community",
                 "user-upload"
             ]
+        },
+        {
+            "id": "cozy-floating-ink-printer",
+            "path": "cozy-floating-ink-printer",
+            "displayName": "浮墨纸匠 Floating Ink Printer",
+            "description": "点墨入水，压下白纸，再举起刚印好的靛蓝水纹。 Draws ink rings on water, presses a blank sheet onto them, then lifts the freshly marbled print.",
+            "author": "Pets Codex user: Pets Codex Admin",
+            "tags": [
+                "community",
+                "user-upload"
+            ]
         }
     ]
 }

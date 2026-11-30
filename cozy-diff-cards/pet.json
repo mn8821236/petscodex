@@ -1,0 +1,7 @@
+{
+  "id": "cozy-diff-cards",
+  "displayName": "改动卡片 Diff Cards",
+  "description": "从左边抽出带凹口的红色减号条，再从右边把带凸边的绿色加号条推入卡槽。 Pulls the notched red minus strip out to the left, then slides the tabbed green plus strip in from the right.",
+  "spritesheetPath": "spritesheet.webp",
+  "author": "Cozy Critters Studio"
+}

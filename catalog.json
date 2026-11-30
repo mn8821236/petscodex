@@ -13255,6 +13255,17 @@
                 "community",
                 "user-upload"
             ]
+        },
+        {
+            "id": "cozy-crack-top-brulee",
+            "path": "cozy-crack-top-brulee",
+            "displayName": "脆壳布蕾 Crack-Top Brûlée",
+            "description": "小勺敲裂焦糖壳，撬起一片脆糖，露出底下的奶黄色布蕾。 Taps through the caramel crust, pries a sugar shard up with its spoon, and reveals the custard underneath.",
+            "author": "Pets Codex user: Pets Codex Admin",
+            "tags": [
+                "community",
+                "user-upload"
+            ]
         }
     ]
 }

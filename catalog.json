@@ -13266,6 +13266,17 @@
                 "community",
                 "user-upload"
             ]
+        },
+        {
+            "id": "cozy-archerfish",
+            "path": "cozy-archerfish",
+            "displayName": "射水鱼 Archerfish",
+            "description": "抬嘴喷出一串水珠，把飞虫打落，再冲过去一口接住。 Aims up, spits a burst of water to knock a fly down, then darts forward to catch it.",
+            "author": "Pets Codex user: Pets Codex Admin",
+            "tags": [
+                "community",
+                "user-upload"
+            ]
         }
     ]
 }

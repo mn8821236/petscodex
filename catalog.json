@@ -13288,6 +13288,17 @@
                 "community",
                 "user-upload"
             ]
+        },
+        {
+            "id": "cozy-pinball-bumper",
+            "path": "cozy-pinball-bumper",
+            "displayName": "街机弹球挡柱 Pinball Bumper",
+            "description": "钢球撞来时压紧弹簧，接着跳起把球弹飞，盯着球从另一边滚回来。 Compresses its spring on contact, launches the steel ball, then watches it roll back from the other side.",
+            "author": "Pets Codex user: Pets Codex Admin",
+            "tags": [
+                "community",
+                "user-upload"
+            ]
         }
     ]
 }

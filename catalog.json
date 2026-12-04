@@ -13321,6 +13321,17 @@
                 "community",
                 "user-upload"
             ]
+        },
+        {
+            "id": "bebe",
+            "path": "bebe",
+            "displayName": "Bebe",
+            "description": "Bebe, a pink-bowed little witch with a polka-dot hood, tiny jointless legs, and long sleeve arms.",
+            "author": "Pets Codex user: eastfeather",
+            "tags": [
+                "community",
+                "user-upload"
+            ]
         }
     ]
 }

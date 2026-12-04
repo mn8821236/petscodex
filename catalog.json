@@ -13310,6 +13310,17 @@
                 "community",
                 "user-upload"
             ]
+        },
+        {
+            "id": "1c-circle",
+            "path": "1c-circle",
+            "displayName": "1C Circle",
+            "description": "A cheerful yellow 1C companion that talks, waves, and hops.",
+            "author": "Pets Codex user: lonegve",
+            "tags": [
+                "community",
+                "user-upload"
+            ]
         }
     ]
 }

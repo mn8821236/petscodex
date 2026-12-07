@@ -13387,6 +13387,17 @@
                 "community",
                 "user-upload"
             ]
+        },
+        {
+            "id": "spike",
+            "path": "spike",
+            "displayName": "Spike",
+            "description": "A compact Codex digital pet inspired by Spike Spiegel, the space-cowboy anime protagonist.",
+            "author": "Pets Codex user: sunaofuchi",
+            "tags": [
+                "community",
+                "user-upload"
+            ]
         }
     ]
 }

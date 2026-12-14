@@ -13486,6 +13486,17 @@
                 "community",
                 "user-upload"
             ]
+        },
+        {
+            "id": "dolia-minghuanzhou",
+            "path": "dolia-minghuanzhou",
+            "displayName": "朵朵",
+            "description": "A fan-made Dolia from Honor of Kings, with an aquamarine fin, a starry veil and a jingling tambourine.",
+            "author": "Pets Codex user: cola_888",
+            "tags": [
+                "community",
+                "user-upload"
+            ]
         }
     ]
 }

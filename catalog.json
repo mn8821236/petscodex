@@ -13519,6 +13519,17 @@
                 "community",
                 "user-upload"
             ]
+        },
+        {
+            "id": "cozy-lantern-keeper-moth",
+            "path": "cozy-lantern-keeper-moth",
+            "displayName": "提灯小飞蛾 Lantern Keeper Moth",
+            "description": "琥珀色的小飞蛾踮脚挂起纸灯。灯笼一歪，它赶忙用两只前足扶正，才放心松手。 An amber moth reaches up to hang its paper lantern. When it tilts, the moth catches it, braces it with both forelegs, and only lets go once it stands straight.",
+            "author": "Pets Codex user: Pets Codex Admin",
+            "tags": [
+                "community",
+                "user-upload"
+            ]
         }
     ]
 }

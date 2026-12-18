@@ -13530,6 +13530,17 @@
                 "community",
                 "user-upload"
             ]
+        },
+        {
+            "id": "cozy-keycap-crab",
+            "path": "cozy-keycap-crab",
+            "displayName": "键帽小螃蟹 Keycap Crab",
+            "description": "珊瑚色小螃蟹把奶油色键帽扣到轴体上，用钳子一按，弹起来的键帽差点把它吓一跳。 A coral crab seats a cream keycap on its switch, presses it with one claw, and startles when it springs back.",
+            "author": "Pets Codex user: Pets Codex Admin",
+            "tags": [
+                "community",
+                "user-upload"
+            ]
         }
     ]
 }

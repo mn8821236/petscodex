@@ -13552,6 +13552,17 @@
                 "community",
                 "user-upload"
             ]
+        },
+        {
+            "id": "cozy-parcel-pika",
+            "path": "cozy-parcel-pika",
+            "displayName": "鼠兔小邮差 Parcel Pika",
+            "description": "A felt alpine courier pulls a red ribbon tight, ties a bow and tucks the parcel back into a mountain satchel.",
+            "author": "Pets Codex user: Pets Codex Admin",
+            "tags": [
+                "community",
+                "user-upload"
+            ]
         }
     ]
 }

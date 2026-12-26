@@ -13618,6 +13618,17 @@
                 "community",
                 "user-upload"
             ]
+        },
+        {
+            "id": "jjok",
+            "path": "jjok",
+            "displayName": "JJOK",
+            "description": "戴着黄色草莓头巾、陪你写代码的小白鼬。",
+            "author": "Pets Codex user: leedouzi",
+            "tags": [
+                "community",
+                "user-upload"
+            ]
         }
     ]
 }

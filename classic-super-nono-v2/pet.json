@@ -1,0 +1,10 @@
+{
+  "id": "classic-super-nono-v2",
+  "displayName": "经典超能NONO",
+  "description": "A nostalgic fan-made Super NoNo companion inspired by the classic 2009-era Seer game art. Soft cyan energy wings, white sphere and expressive dual digital eyes. Natural bilateral blinks, mirrored left/right movement, nine animation states and sixteen gaze directions. 经典赛尔号超能NONO同人动态形象，双眼自然眨眼，左右跑动对称。",
+  "spritesheetPath": "spritesheet.webp",
+  "spriteVersionNumber": 2,
+  "sourceUrl": "https://seer.61.com/",
+  "rightsNotice": "Unofficial AI-assisted fan-created animation. No official game sprite files are included. Not affiliated with or endorsed by Seer or OpenAI; underlying character rights remain with their respective rights holders. No license to underlying character rights is granted.",
+  "generationMethod": "AI-assisted original pose redraws from visual references, iterative human-directed art review, deterministic framewise mirroring, and sprite-atlas validation."
+}

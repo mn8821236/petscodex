@@ -13607,6 +13607,17 @@
                 "community",
                 "user-upload"
             ]
+        },
+        {
+            "id": "luna-moon-witch",
+            "path": "luna-moon-witch",
+            "displayName": "Luna Moon Witch",
+            "description": "A silver-haired little moon witch with a violet rose, tiny bat wings and a joyful jump. She waves, walks and dozes off.",
+            "author": "Pets Codex user: lyrics_yi",
+            "tags": [
+                "community",
+                "user-upload"
+            ]
         }
     ]
 }

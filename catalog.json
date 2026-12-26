@@ -13585,6 +13585,17 @@
                 "community",
                 "user-upload"
             ]
+        },
+        {
+            "id": "cozy-kite-apprentice",
+            "path": "cozy-kite-apprentice",
+            "displayName": "放风筝学徒 Kite Apprentice",
+            "description": "小学徒把彩色风筝托上风口，仰头看它升高，再用双手收线，伸手接住。 The apprentice lifts a patchwork kite into the breeze, watches it climb, then reels it in with both hands and catches it.",
+            "author": "Pets Codex user: Pets Codex Admin",
+            "tags": [
+                "community",
+                "user-upload"
+            ]
         }
     ]
 }

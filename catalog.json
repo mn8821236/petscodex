@@ -13596,6 +13596,17 @@
                 "community",
                 "user-upload"
             ]
+        },
+        {
+            "id": "classic-super-nono-v2",
+            "path": "classic-super-nono-v2",
+            "displayName": "经典超能NONO",
+            "description": "A nostalgic fan-made Super NoNo companion inspired by the classic 2009-era Seer game art. Soft cyan energy wings, white sphere and expressive dual digital eyes. Natural bilateral blinks, mirrored left/right movement, nine animation states and sixteen gaze directions. 经典赛尔号超能NONO同人动态形象，双眼自然眨眼，左右跑动对称。",
+            "author": "Pets Codex user: nono-studio",
+            "tags": [
+                "community",
+                "user-upload"
+            ]
         }
     ]
 }

@@ -13629,6 +13629,17 @@
                 "community",
                 "user-upload"
             ]
+        },
+        {
+            "id": "cozy-little-potter-raccoon",
+            "path": "cozy-little-potter-raccoon",
+            "displayName": "陶艺小浣熊 Little Potter Raccoon",
+            "description": "穿向日葵围裙的小浣熊用双爪把陶泥扶正，拉高、收颈、捏出瓶口，再举爪庆祝。 In a sunflower apron, the little raccoon centers the clay, draws it up, shapes a narrow neck and flared rim, then raises both paws in delight.",
+            "author": "Pets Codex user: Pets Codex Admin",
+            "tags": [
+                "community",
+                "user-upload"
+            ]
         }
     ]
 }

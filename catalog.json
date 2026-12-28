@@ -13651,6 +13651,18 @@
                 "community",
                 "user-upload"
             ]
+        },
+        {
+            "id": "maisui",
+            "path": "maisui",
+            "displayName": "麦穗 Maisui",
+            "description": "戴着麦穗的橘白猫会举爪抢答，思考时轻敲脑袋。改编自网络表情，原画师未详。 Maisui raises a paw to volunteer, then taps its forehead to think. Based on a circulating cat meme. Original illustrator unknown.",
+            "author": "Uderwood-TZ",
+            "tags": [
+                "community",
+                "cat",
+                "meme"
+            ]
         }
     ]
 }

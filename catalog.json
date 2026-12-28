@@ -13640,6 +13640,17 @@
                 "community",
                 "user-upload"
             ]
+        },
+        {
+            "id": "cozy-little-weaver",
+            "path": "cozy-little-weaver",
+            "displayName": "小小织布师 Little Weaver",
+            "description": "织布师把木梭从左向右穿过经线，双手压紧纬线，笑着举起青绿和珊瑚色相间的条纹布。 The weaver passes a wooden shuttle from left to right through the warp, presses the weft into place and proudly lifts the teal and coral stripes.",
+            "author": "Pets Codex user: Pets Codex Admin",
+            "tags": [
+                "community",
+                "user-upload"
+            ]
         }
     ]
 }
